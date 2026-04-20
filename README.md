@@ -1,2 +1,7 @@
-# demo-lumine-clinica-dental
-Demo web para Lúmine | Clínica dental — diseñada por eterlab.
+# Lúmine | Clínica dental
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
